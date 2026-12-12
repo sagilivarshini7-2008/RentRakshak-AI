@@ -1,16 +1,57 @@
-# React + Vite
+RentRakshak AI 🏠
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Understand your rental agreement before you sign it.
 
-Currently, two official plugins are available:
+RentRakshak AI is an AI-powered rental agreement assistant designed to help tenants understand rental agreements in simple English and Telugu.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 Live Demo
 
-## React Compiler
+https://rentrakshak-ai.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✨ Features
 
-## Expanding the ESLint configuration
+- Upload rental agreements in PDF or image format.
+- Analyze agreements using AI.
+- Get simple explanations in English and Telugu.
+- Extract important details such as rent, security deposit and deadlines.
+- Identify potentially risky or unusual clauses.
+- View tenant responsibilities and obligations.
+- Get an interactive checklist.
+- Ask questions about the uploaded agreement using AI chat.
+- Remove the uploaded document from the application.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Technologies Used
+
+- React.js
+- Vite
+- CSS
+- Node.js
+- Express.js
+- Google Gemini AI
+- PDF.js
+- Tesseract.js
+
+🎯 Problem We Solve
+
+Many tenants, especially students, struggle to understand complex rental agreements. RentRakshak AI makes important rental terms easier to understand and helps tenants identify clauses that may need attention.
+
+🚀 Future Improvements
+
+- Better risk detection.
+- More Indian regional languages.
+- Improved document verification.
+- More detailed legal clause explanations.
+
+⚠️ Disclaimer
+
+RentRakshak AI provides AI-generated information for educational purposes only. It is not a substitute for professional legal advice.
+
+👩‍💻 Developer
+
+Built as an AI hackathon project.
+
+GitHub Repository:
+https://github.com/sagilivarshini7-2008/RentRakshak-AI
+
+Live Application:
+https://rentrakshak-ai.vercel.app
